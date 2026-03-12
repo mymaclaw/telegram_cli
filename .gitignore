@@ -1,0 +1,19 @@
+*.session
+*.enc
+__pycache__
+dist/
+build/
+*.egg-info
+.env
+config.toml
+.venv/
+.tg-agents/
+
+# Local runtime data with message content
+transcripts/*.md
+
+# Ralph runtime artifacts
+scripts/ralph/.last-branch
+scripts/ralph/prd.json
+scripts/ralph/progress.txt
+scripts/ralph/archive/
